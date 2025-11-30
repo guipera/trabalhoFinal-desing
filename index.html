@@ -35,10 +35,10 @@
         <ul>
             <li><a href="#inicio">Início</a></li>
             <li><a href="#destinos">Destinos</a></li>
-            <li><a href="#carrossel">Carrossel</a></li>
-            <li><a href="#tabela">Pacotes</a></li>
             <li><a href="#contato">Contato</a></li>
             <li><a href="#painel">Painel de Fotos</a></li>
+            <li><a href="#carrossel">Carrossel</a></li>
+            <li><a href="#tabela">Pacotes</a></li>
         </ul>
     </nav>
 </header>
@@ -57,7 +57,7 @@
 
         <div class="conteudo-inicial">
             <div class="item">
-                <img src="img/img1.webp" alt="Praia na Europa" width="400" height="220">
+                <img src="img/img1.jpg" alt="Praia na Europa" width="400" height="220">
                 <p>Encontre os melhores pacotes e dicas para suas aventuras pelo mundo.</p>
             </div>
             <div class="item">
@@ -77,16 +77,16 @@
     <section id="destinos">
         <h2>Galeria de Destinos</h2>
         <div class="galeria">
-            <div class="card card-link" data-bs-toggle="modal" data-bs-target="#modalParis">
-                <img src="img/img4.webp" alt="Paris" width="400" height="200">
+            <div class="card">
+                <img src="img/img4.png" alt="Paris" width="400" height="200">
                 <p>Pacote para Paris</p>
             </div>
-            <div class="card card-link" data-bs-toggle="modal" data-bs-target="#modalPeru">
+            <div class="card">
                 <img src="img/img5.webp" alt="Peru" width="400" height="200">
                 <p>Aventura no Peru</p>
             </div>
-            <div class="card card-link" data-bs-toggle="modal" data-bs-target="#modalJapao">
-                <img src="img/img6.webp" alt="Japão" width="400" height="200">
+            <div class="card">
+                <img src="img/img6.jpg" alt="Japão" width="400" height="200">
                 <p>Belezas do Japão</p>
             </div>
             <div class="card"><img src="img/img7.jpg" alt="Praias no Nordeste" width="400" height="200"><p>Praias do Nordeste</p></div>
@@ -98,7 +98,57 @@
         <a href="#topo" class="voltar">Voltar ao topo</a>
     </section>
 
-    <!-- SEÇÃO 3 - Carrossel Bootstrap -->
+    <!-- SEÇÃO 3 - Contato (Formulário + Figura) -->
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+        <div class="grid-contato">
+            <form>
+                <fieldset>
+                    <legend>Fale Conosco</legend>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="data">Data da viagem:</label>
+                    <input type="date" id="data" name="data">
+
+                    <label for="pessoas">Número de pessoas:</label>
+                    <input type="number" id="pessoas" name="pessoas" min="1" max="10">
+
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+                    <button type="submit">Enviar</button>
+                </fieldset>
+            </form>
+
+            <picture>
+                <source media="(max-width: 600px)" srcset="img/img10.webp" type="image/webp">
+                <source media="(max-width: 1200px)" srcset="img/img3.webp" type="image/webp">
+                <img src="img/img2.webp" alt="Pessoa planejando viagem" class="imagem-contato" width="600" height="400">
+            </picture>
+        </div>
+        <a href="#topo" class="voltar">Voltar ao topo</a>
+    </section>
+
+    <!-- SEÇÃO 4 - Painel de Fotos -->
+    <section id="painel">
+        <h2>Painel de Fotos</h2>
+        <div class="painel-grid-2">
+            <div class="foto foto-pequena" style="background-image: url('img/img11.webp'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto 1"></div>
+            <div class="foto foto-pequena" style="background-image: url('img/img8.jpg'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto 2"></div>
+            <div class="foto foto-grande" style="background-image: url('img/img13.jpg'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto de Cachoeiras"></div>
+            <div class="foto foto-grande" style="background-image: url('img/img15.jpg'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto 3"></div>
+            <div class="foto foto-pequena" style="background-image: url('img/img14.jpg'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto de Viagem"></div>
+            <div class="foto foto-pequena" style="background-image: url('img/img2.webp'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto Paradisíaca"></div>
+        </div>
+
+        <a href="#topo" class="voltar">Voltar ao topo</a>
+    </section>
+
+    <!-- SEÇÃO 5 - Carrossel Bootstrap -->
     <section id="carrossel">
         <h2>Explorar Destinos</h2>
         <div class="carrossel-container">
@@ -110,7 +160,7 @@
                 </div>
                 <div class="carousel-inner">
                     <div class="carousel-item active">
-                        <img src="img/img4.webp" class="d-block w-100" alt="Paris">
+                        <img src="img/img4.png" class="d-block w-100" alt="Paris">
                         <div class="carousel-caption d-none d-md-block">
                             <h5>Paris - A Cidade Luz</h5>
                             <p>Visite a capital francesa e explore seus monumentos históricos.</p>
@@ -124,7 +174,7 @@
                         </div>
                     </div>
                     <div class="carousel-item">
-                        <img src="img/img6.webp" class="d-block w-100" alt="Japão">
+                        <img src="img/img6.jpg" class="d-block w-100" alt="Japão">
                         <div class="carousel-caption d-none d-md-block">
                             <h5>Japão - Cultura Milenar</h5>
                             <p>Conheça a tradição e modernidade do Japão.</p>
@@ -144,7 +194,7 @@
         <a href="#topo" class="voltar">Voltar ao topo</a>
     </section>
 
-    <!-- SEÇÃO 4 - Tabela de Pacotes -->
+    <!-- SEÇÃO 6 - Tabela de Pacotes -->
     <section id="tabela">
         <h2>Nossos Pacotes</h2>
         <div class="table-responsive">
@@ -197,54 +247,21 @@
                 </tbody>
             </table>
         </div>
-        <a href="#topo" class="voltar">Voltar ao topo</a>
-    </section>
 
-    <!-- SEÇÃO 5 - Contato (Formulário + Figura) -->
-    <section id="contato">
-        <h2>Entre em Contato</h2>
-        <div class="grid-contato">
-            <form>
-                <fieldset>
-                    <legend>Fale Conosco</legend>
-                    <label for="nome">Nome:</label>
-                    <input type="text" id="nome" name="nome" required>
-
-                    <label for="email">E-mail:</label>
-                    <input type="email" id="email" name="email" required>
-
-                    <label for="data">Data da viagem:</label>
-                    <input type="date" id="data" name="data">
-
-                    <label for="pessoas">Número de pessoas:</label>
-                    <input type="number" id="pessoas" name="pessoas" min="1" max="10">
-
-                    <label for="mensagem">Mensagem:</label>
-                    <textarea id="mensagem" name="mensagem" rows="4"></textarea>
-
-                    <button type="submit">Enviar</button>
-                </fieldset>
-            </form>
-
-            <picture>
-                <source media="(max-width: 600px)" srcset="img/img10.webp" type="image/webp">
-                <source media="(max-width: 1200px)" srcset="img/img3.webp" type="image/webp">
-                <img src="img/img2.webp" alt="Pessoa planejando viagem" class="imagem-contato" width="600" height="400">
-            </picture>
-        </div>
-        <a href="#topo" class="voltar">Voltar ao topo</a>
-    </section>
-
-    <!-- SEÇÃO 6 - Painel de Fotos -->
-    <section id="painel">
-        <h2>Painel de Fotos</h2>
-        <div class="painel-grid-2">
-            <div class="foto foto-pequena" style="background-image: url('img/img11.webp'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto 1"></div>
-            <div class="foto foto-pequena" style="background-image: url('img/img8.jpg'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto 2"></div>
-            <div class="foto foto-grande" style="background-image: url('img/img13.jpg'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto de Cachoeiras"></div>
-            <div class="foto foto-grande" style="background-image: url('img/img15.jpg'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto 3"></div>
-            <div class="foto foto-pequena" style="background-image: url('img/img14.jpg'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto de Viagem"></div>
-            <div class="foto foto-pequena" style="background-image: url('img/img2.webp'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto Paradisíaca"></div>
+        <h3 class="mt-5">Pacotes em Detalhes</h3>
+        <div class="galeria-pacotes">
+            <div class="card card-link" data-bs-toggle="modal" data-bs-target="#modalParis">
+                <img src="img/img4.png" alt="Paris" width="400" height="200">
+                <p>Pacote para Paris</p>
+            </div>
+            <div class="card card-link" data-bs-toggle="modal" data-bs-target="#modalPeru">
+                <img src="img/img5.webp" alt="Peru" width="400" height="200">
+                <p>Aventura no Peru</p>
+            </div>
+            <div class="card card-link" data-bs-toggle="modal" data-bs-target="#modalJapao">
+                <img src="img/img6.jpg" alt="Japão" width="400" height="200">
+                <p>Belezas do Japão</p>
+            </div>
         </div>
 
         <a href="#topo" class="voltar">Voltar ao topo</a>
@@ -257,7 +274,7 @@
 
 <!-- ===== MODAIS BOOTSTRAP ===== -->
 <!-- Modal Paris -->
-<div class="modal fade" id="modalParis" tabindex="-1" aria-labelledby="modalParisLabel" aria-hidden="true">
+<div class="modal fade" id="modalParis" tabindex="-1" role="dialog" aria-labelledby="modalParisLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">
         <div class="modal-content">
             <div class="modal-header">
@@ -265,7 +282,7 @@
                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
-                <img src="img/img4.webp" class="img-fluid" alt="Paris">
+                <img src="img/img4.png" class="img-fluid" alt="Paris">
                 <p class="mt-3"><strong>Paris - A Cidade Luz</strong></p>
                 <p>Descubra a magia de Paris com seus monumentos históricos, museus de classe mundial e restaurantes incríveis. Visite a Torre Eiffel, o Louvre e aproveite os cafés parisienses autênticos.</p>
                 <p><strong>Preço:</strong> R$ 3.500,00 | <strong>Duração:</strong> 7 dias</p>
@@ -279,7 +296,7 @@
 </div>
 
 <!-- Modal Peru -->
-<div class="modal fade" id="modalPeru" tabindex="-1" aria-labelledby="modalPeruLabel" aria-hidden="true">
+<div class="modal fade" id="modalPeru" tabindex="-1" role="dialog" aria-labelledby="modalPeruLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">
         <div class="modal-content">
             <div class="modal-header">
@@ -301,7 +318,7 @@
 </div>
 
 <!-- Modal Japão -->
-<div class="modal fade" id="modalJapao" tabindex="-1" aria-labelledby="modalJapaoLabel" aria-hidden="true">
+<div class="modal fade" id="modalJapao" tabindex="-1" role="dialog" aria-labelledby="modalJapaoLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">
         <div class="modal-content">
             <div class="modal-header">
@@ -309,7 +326,7 @@
                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
-                <img src="img/img6.webp" class="img-fluid" alt="Japão">
+                <img src="img/img6.jpg" class="img-fluid" alt="Japão">
                 <p class="mt-3"><strong>Japão - Tradição e Modernidade</strong></p>
                 <p>Mergulhe na fascinante cultura japonesa visitando Tóquio, Kyoto e Osaka. Explore templos antigos, defrute de culinária de classe mundial, e experimente a harmonía entre tradição e tecnologia.</p>
                 <p><strong>Preço:</strong> R$ 5.800,00 | <strong>Duração:</strong> 14 dias</p>
