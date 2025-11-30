@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volta ao Mundo - Blog de Viagem</title>
+
+    <!-- Metatags SEO -->
+    <meta name="description" content="Blog e loja de viagem com dicas, pacotes e aventuras ao redor do mundo.">
+    <meta name="keywords" content="viagem, turismo, blog, pacotes, destinos, aventura">
+    <meta name="author" content="Guilherme Pereira da Silva">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Volta ao Mundo - Blog de Viagem">
+    <meta property="og:description" content="Descubra o mundo com a gente! Dicas, pacotes e experiências incríveis.">
+    <meta property="og:image" content="img/img2.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:type" content="website">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Importa o CSS -->
+    <link rel="stylesheet" href="css/estilo.css">
+
+    <!-- Fonte -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header id="topo">
+    <h1>🌍 Volta ao Mundo - Blog de Viagem</h1>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#destinos">Destinos</a></li>
+            <li><a href="#carrossel">Carrossel</a></li>
+            <li><a href="#tabela">Pacotes</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><a href="#painel">Painel de Fotos</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <!-- SEÇÃO 1 - Início -->
+    <section id="inicio">
+        <h2>Descubra o mundo com a gente!</h2>
+
+        <!-- Imagem otimizada -->
+        <picture>
+            <source media="(max-width: 600px)" srcset="img/img10.webp" type="image/webp">
+            <source media="(max-width: 1200px)" srcset="img/img12.webp" type="image/webp">
+            <img src="img/img2.webp" alt="Paisagem paradisíaca" class="imagem-principal" width="1920" height="1080">
+        </picture>
+
+        <div class="conteudo-inicial">
+            <div class="item">
+                <img src="img/img1.webp" alt="Praia na Europa" width="400" height="220">
+                <p>Encontre os melhores pacotes e dicas para suas aventuras pelo mundo.</p>
+            </div>
+            <div class="item">
+                <img src="img/img3.webp" alt="Viagem" width="400" height="220">
+                <p>Viaje leve! Produtos e acessórios ideais para qualquer destino.</p>
+            </div>
+            <div class="item">
+                <img src="img/img10.webp" alt="Montanhas" width="400" height="220">
+                <p>Explore trilhas, serras e destinos incríveis com segurança e conforto.</p>
+            </div>
+        </div>
+
+        <a href="#topo" class="voltar">Voltar ao topo</a>
+    </section>
+
+    <!-- SEÇÃO 2 - Galeria de Destinos -->
+    <section id="destinos">
+        <h2>Galeria de Destinos</h2>
+        <div class="galeria">
+            <div class="card card-link" data-bs-toggle="modal" data-bs-target="#modalParis">
+                <img src="img/img4.webp" alt="Paris" width="400" height="200">
+                <p>Pacote para Paris</p>
+            </div>
+            <div class="card card-link" data-bs-toggle="modal" data-bs-target="#modalPeru">
+                <img src="img/img5.webp" alt="Peru" width="400" height="200">
+                <p>Aventura no Peru</p>
+            </div>
+            <div class="card card-link" data-bs-toggle="modal" data-bs-target="#modalJapao">
+                <img src="img/img6.webp" alt="Japão" width="400" height="200">
+                <p>Belezas do Japão</p>
+            </div>
+            <div class="card"><img src="img/img7.jpg" alt="Praias no Nordeste" width="400" height="200"><p>Praias do Nordeste</p></div>
+            <div class="card"><img src="img/img8.jpg" alt="Trilhas Patagonia" width="400" height="200"><p>Trilhas da Patagônia</p></div>
+            <div class="card"><img src="img/img9.jpg" alt="Safari na África" width="400" height="200"><p>Safari na África</p></div>
+            <div class="card"><img src="img/img11.webp" alt="Cachoeiras" width="400" height="200"><p>Melhores Cachoeiras</p></div>
+            <div class="card"><img src="img/img12.webp" alt="Argentina" width="400" height="200"><p>Conheça mais sobre a Argentina</p></div>
+        </div>
+        <a href="#topo" class="voltar">Voltar ao topo</a>
+    </section>
+
+    <!-- SEÇÃO 3 - Carrossel Bootstrap -->
+    <section id="carrossel">
+        <h2>Explorar Destinos</h2>
+        <div class="carrossel-container">
+            <div id="carrosselDestinos" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carrosselDestinos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carrosselDestinos" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carrosselDestinos" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="img/img4.webp" class="d-block w-100" alt="Paris">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Paris - A Cidade Luz</h5>
+                            <p>Visite a capital francesa e explore seus monumentos históricos.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/img5.webp" class="d-block w-100" alt="Peru">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Peru - Machu Picchu</h5>
+                            <p>Descubra uma das 7 maravilhas do mundo moderno.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/img6.webp" class="d-block w-100" alt="Japão">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Japão - Cultura Milenar</h5>
+                            <p>Conheça a tradição e modernidade do Japão.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carrosselDestinos" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carrosselDestinos" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <a href="#topo" class="voltar">Voltar ao topo</a>
+    </section>
+
+    <!-- SEÇÃO 4 - Tabela de Pacotes -->
+    <section id="tabela">
+        <h2>Nossos Pacotes</h2>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover table-bordered">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Destino</th>
+                        <th>Duração</th>
+                        <th>Preço</th>
+                        <th>Inclusos</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Paris</td>
+                        <td>7 dias</td>
+                        <td>R$ 3.500,00</td>
+                        <td>Passagem, Hotel, Passeios</td>
+                        <td><span class="badge bg-success">Disponível</span></td>
+                    </tr>
+                    <tr>
+                        <td>Peru</td>
+                        <td>10 dias</td>
+                        <td>R$ 4.200,00</td>
+                        <td>Passagem, Hotel, Guia Turístico</td>
+                        <td><span class="badge bg-success">Disponível</span></td>
+                    </tr>
+                    <tr>
+                        <td>Japão</td>
+                        <td>14 dias</td>
+                        <td>R$ 5.800,00</td>
+                        <td>Passagem, Hotel, Refeições</td>
+                        <td><span class="badge bg-warning text-dark">Limitado</span></td>
+                    </tr>
+                    <tr>
+                        <td>Nordeste</td>
+                        <td>5 dias</td>
+                        <td>R$ 1.800,00</td>
+                        <td>Hotel, Passeios, Transporte</td>
+                        <td><span class="badge bg-success">Disponível</span></td>
+                    </tr>
+                    <tr>
+                        <td>Patagônia</td>
+                        <td>12 dias</td>
+                        <td>R$ 6.500,00</td>
+                        <td>Passagem, Hotel, Trilhas</td>
+                        <td><span class="badge bg-danger">Indisponível</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <a href="#topo" class="voltar">Voltar ao topo</a>
+    </section>
+
+    <!-- SEÇÃO 5 - Contato (Formulário + Figura) -->
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+        <div class="grid-contato">
+            <form>
+                <fieldset>
+                    <legend>Fale Conosco</legend>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="data">Data da viagem:</label>
+                    <input type="date" id="data" name="data">
+
+                    <label for="pessoas">Número de pessoas:</label>
+                    <input type="number" id="pessoas" name="pessoas" min="1" max="10">
+
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+                    <button type="submit">Enviar</button>
+                </fieldset>
+            </form>
+
+            <picture>
+                <source media="(max-width: 600px)" srcset="img/img10.webp" type="image/webp">
+                <source media="(max-width: 1200px)" srcset="img/img3.webp" type="image/webp">
+                <img src="img/img2.webp" alt="Pessoa planejando viagem" class="imagem-contato" width="600" height="400">
+            </picture>
+        </div>
+        <a href="#topo" class="voltar">Voltar ao topo</a>
+    </section>
+
+    <!-- SEÇÃO 6 - Painel de Fotos -->
+    <section id="painel">
+        <h2>Painel de Fotos</h2>
+        <div class="painel-grid-2">
+            <div class="foto foto-pequena" style="background-image: url('img/img11.webp'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto 1"></div>
+            <div class="foto foto-pequena" style="background-image: url('img/img8.jpg'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto 2"></div>
+            <div class="foto foto-grande" style="background-image: url('img/img13.jpg'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto de Cachoeiras"></div>
+            <div class="foto foto-grande" style="background-image: url('img/img15.jpg'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto 3"></div>
+            <div class="foto foto-pequena" style="background-image: url('img/img14.jpg'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto de Viagem"></div>
+            <div class="foto foto-pequena" style="background-image: url('img/img2.webp'); background-repeat: no-repeat; background-size: cover;" role="img" aria-label="Foto Paradisíaca"></div>
+        </div>
+
+        <a href="#topo" class="voltar">Voltar ao topo</a>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Loja & Blog de Viagem - Todos os direitos reservados.</p>
+</footer>
+
+<!-- ===== MODAIS BOOTSTRAP ===== -->
+<!-- Modal Paris -->
+<div class="modal fade" id="modalParis" tabindex="-1" aria-labelledby="modalParisLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalParisLabel">Pacote para Paris</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <img src="img/img4.webp" class="img-fluid" alt="Paris">
+                <p class="mt-3"><strong>Paris - A Cidade Luz</strong></p>
+                <p>Descubra a magia de Paris com seus monumentos históricos, museus de classe mundial e restaurantes incríveis. Visite a Torre Eiffel, o Louvre e aproveite os cafés parisienses autênticos.</p>
+                <p><strong>Preço:</strong> R$ 3.500,00 | <strong>Duração:</strong> 7 dias</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                <button type="button" class="btn btn-primary">Contratar Pacote</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Peru -->
+<div class="modal fade" id="modalPeru" tabindex="-1" aria-labelledby="modalPeruLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalPeruLabel">Aventura no Peru</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <img src="img/img5.webp" class="img-fluid" alt="Peru">
+                <p class="mt-3"><strong>Peru - Machu Picchu e Mais</strong></p>
+                <p>Viva a emoção de explorar Machu Picchu, uma das 7 maravilhas do mundo moderno. Conheça a cultura inca, explore o Vale Sagrado e desfrute da culinária peruana única.</p>
+                <p><strong>Preço:</strong> R$ 4.200,00 | <strong>Duração:</strong> 10 dias</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                <button type="button" class="btn btn-primary">Contratar Pacote</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Japão -->
+<div class="modal fade" id="modalJapao" tabindex="-1" aria-labelledby="modalJapaoLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalJapaoLabel">Belezas do Japão</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <img src="img/img6.webp" class="img-fluid" alt="Japão">
+                <p class="mt-3"><strong>Japão - Tradição e Modernidade</strong></p>
+                <p>Mergulhe na fascinante cultura japonesa visitando Tóquio, Kyoto e Osaka. Explore templos antigos, defrute de culinária de classe mundial, e experimente a harmonía entre tradição e tecnologia.</p>
+                <p><strong>Preço:</strong> R$ 5.800,00 | <strong>Duração:</strong> 14 dias</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                <button type="button" class="btn btn-primary">Contratar Pacote</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

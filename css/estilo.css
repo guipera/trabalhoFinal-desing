@@ -1,0 +1,467 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff7f0;
+    color: #333;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #ff7b00;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* ===== SEÇÕES ===== */
+section {
+    min-height: 100vh;
+    padding: 60px 20px;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section#painel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+section#painel h2 {
+    width: 100%;
+    text-align: center;
+}
+
+section#painel .painel-grid-2 {
+    margin: 30px auto;
+}
+
+section#painel .voltar {
+    display: block;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* ===== IMAGEM PRINCIPAL (90% ALTURA DA TELA) ===== */
+.imagem-principal {
+    display: block;
+    margin: 0 auto;
+    height: 90vh;
+    width: auto;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ===== CONTEÚDO INICIAL ===== */
+.conteudo-inicial {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    justify-items: center;
+    margin-top: 40px;
+}
+
+.item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.item p {
+    margin-top: 10px;
+}
+
+/* ===== GALERIA ===== */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background-color: #fff;
+    border: 2px solid #ff7b00;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ===== FORMULÁRIO ===== */
+.grid-contato {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.grid-contato form {
+    display: grid;
+    gap: 15px;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #ff7b00;
+}
+
+.grid-contato input,
+.grid-contato textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.grid-contato button {
+    background-color: #ff7b00;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.grid-contato button:hover {
+    background-color: #e76a00;
+}
+
+.imagem-contato {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+
+/* Painel de Fotos 2 - Com foto grande no centro */
+.painel-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    width: 75%;
+    margin: 30px auto;
+    height: auto;
+}
+
+/* Em telas grandes */
+@media (min-width: 1200px) {
+    .painel-grid-2 {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        width: 75%;
+        height: auto;
+    }
+
+    /* 1ª foto - Pequena (canto superior esquerdo) */
+    .foto:nth-child(1) {
+        min-height: 150px;
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    /* 2ª foto - Pequena (canto superior direito) */
+    .foto:nth-child(2) {
+        min-height: 150px;
+        grid-column: 3;
+        grid-row: 1;
+    }
+
+    /* 3ª foto - GRANDE (centro) */
+    .foto:nth-child(3) {
+        min-height: 350px;
+        grid-column: 2;
+        grid-row: 1 / 3;
+    }
+
+    /* 4ª foto - Pequena (canto inferior esquerdo) */
+    .foto:nth-child(4) {
+        min-height: 350px;
+        grid-column: 1;
+        grid-row: 2 / 4;
+    }
+
+    /* 5ª foto - Pequena (canto inferior direito) */
+    .foto:nth-child(5) {
+        min-height: 350px;
+        grid-column: 3;
+        grid-row: 2 / 4;
+    }
+
+    /* 6ª foto - Pequena (embaixo no meio) */
+    .foto:nth-child(6) {
+        min-height: 150px;
+        grid-column: 2;
+        grid-row: 3;
+    }
+}
+
+/* Em telas médias */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .painel-grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        width: 80%;
+    }
+
+    .foto:nth-child(1) {
+        min-height: 150px;
+    }
+
+    .foto:nth-child(2) {
+        min-height: 150px;
+    }
+
+    .foto:nth-child(3) {
+        min-height: 250px;
+        grid-column: span 2;
+    }
+
+    .foto:nth-child(4) {
+        min-height: 150px;
+    }
+
+    .foto:nth-child(5) {
+        min-height: 150px;
+    }
+
+    .foto:nth-child(6) {
+        min-height: 150px;
+        grid-column: span 2;
+    }
+}
+
+/* Em telas pequenas */
+@media (max-width: 767px) {
+    .painel-grid-2 {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        width: 90%;
+    }
+
+    .foto:nth-child(1) {
+        min-height: 150px;
+    }
+
+    .foto:nth-child(2) {
+        min-height: 150px;
+    }
+
+    .foto:nth-child(3) {
+        min-height: 250px;
+    }
+
+    .foto:nth-child(4) {
+        min-height: 150px;
+    }
+
+    .foto:nth-child(5) {
+        min-height: 150px;
+    }
+
+    .foto:nth-child(6) {
+        min-height: 150px;
+    }
+}
+
+.painel-grid-2 .foto {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.painel-grid-2 .foto:hover {
+    transform: scale(1.05);
+}
+
+/* ===== CARROSSEL BOOTSTRAP ===== */
+section#carrossel {
+    min-height: 100vh;
+    padding: 60px 20px;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.carrossel-container {
+    max-width: 900px;
+    margin: 30px auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-inner img {
+    max-height: 400px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+/* ===== TABELA BOOTSTRAP ===== */
+section#tabela {
+    min-height: 100vh;
+    padding: 60px 20px;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.table-responsive {
+    margin-top: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.table {
+    margin-bottom: 0;
+    border-collapse: collapse;
+}
+
+.table thead {
+    background-color: #ff7b00;
+    color: white;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #fff7f0;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #ffe8d4;
+    cursor: pointer;
+}
+
+.table th {
+    font-weight: 600;
+    text-align: center;
+    padding: 15px;
+}
+
+.table td {
+    text-align: center;
+    padding: 12px;
+}
+
+.badge {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+}
+
+/* ===== GALERIA - CARDS COM MODAL ===== */
+.card-link {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-link:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(255, 123, 0, 0.3);
+}
+
+/* ===== MODAL BOOTSTRAP ===== */
+.modal-content {
+    border: 2px solid #ff7b00;
+    border-radius: 10px;
+}
+
+.modal-header {
+    background-color: #ff7b00;
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+.modal-body img {
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.modal-footer {
+    background-color: #f8f9fa;
+}
+
+.btn-primary {
+    background-color: #ff7b00;
+    border-color: #ff7b00;
+}
+
+.btn-primary:hover {
+    background-color: #e76a00;
+    border-color: #e76a00;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #ff7b00;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.voltar {
+    display: inline-block;
+    margin-top: 40px;
+    color: #ff7b00;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.voltar:hover {
+    text-decoration: underline;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 900px) {
+    .grid-contato {
+        grid-template-columns: 1fr;
+    }
+
+    .imagem-contato {
+        order: -1;
+    }
+
+    .imagem-principal {
+        width: 100%;
+        height: auto;
+    }
+}
